@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      th:replace="~{layout :: layout(~{::title}, ~{::section})}">
+<head>
+    <title>Welcome</title>
+</head>
+<body>
+<section th:fragment="content">
+    <div class="hero">
+        <h1>Welcome to <span class="highlight">MyApp</span></h1>
+        <p class="hero-subtitle">A clean Spring Boot web application powered by Thymeleaf</p>
+        <div class="hero-actions">
+            <a th:href="@{/about}" class="btn btn-primary">Learn More</a>
+            <a th:href="@{/contact}" class="btn btn-secondary">Get in Touch</a>
+        </div>
+    </div>
+
+    <div class="features">
+        <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Fast</h3>
+            <p>Built on Spring Boot for rapid, production-ready performance out of the box.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">🎨</div>
+            <h3>Beautiful</h3>
+            <p>Clean, responsive design that looks great on every device and screen size.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">🔧</div>
+            <h3>Extensible</h3>
+            <p>Modular structure makes it easy to add features, routes, and services.</p>
+        </div>
+    </div>
+</section>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      th:replace="~{layout :: layout(~{::title}, ~{::section})}">
+<head>
+    <title>About</title>
+</head>
+<body>
+<section th:fragment="content">
+    <div class="page-header">
+        <h1>About</h1>
+        <p>A little bit about this application</p>
+    </div>
+
+    <div class="content-card">
+        <h2>What is MyApp?</h2>
+        <p>MyApp is a Spring Boot web application template using Thymeleaf for server-side rendering. It provides a clean starting point for building modern Java web applications without the complexity of a separate frontend framework.</p>
+
+        <h2>Tech Stack</h2>
+        <ul class="tech-list">
+            <li><strong>Spring Boot 3.2</strong> — Application framework</li>
+            <li><strong>Thymeleaf</strong> — Server-side templating engine</li>
+            <li><strong>Maven</strong> — Build and dependency management</li>
+            <li><strong>Java 17</strong> — Language runtime</li>
+        </ul>
+
+        <h2>Getting Started</h2>
+        <p>Run the app with <code>mvn spring-boot:run</code> and navigate to <code>http://localhost:8080</code>. Spring Boot DevTools is included, so changes to templates and resources are picked up automatically.</p>
+    </div>
+</section>
+</body>
+</html>
